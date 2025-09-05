@@ -1,1 +1,16 @@
 # MAS_HW-LLM_Agents_in_Auctions_and_Negotiations
+
+A multi-agent simulation where a company uses AI-powered contractors to complete construction projects through a combination of reverse auctions and automated negotiations. The reasoning for each agent is powered by an LLM (GPT-4o-mini, using the OpenAI API).
+
+## Reasoning principle
+
+This project models a real-world contracting scenario:
+1. ACME Corp needs to hire for four construction tasks: structural design, building, electrical/plumbing, and interior design.
+2. It uses a Reverse Dutch Auction for each task: starting with a low price and raising it until a contractor agrees to bid.
+3. For all interested contractors, ACME enters a Monotonic Concession Protocol to negotiate the price down over several rounds.
+4. The contract is awarded to the company with the best final offer.
+
+## The Agents
+
+  - ACMEAgent: Represents the buying company. Its goal is to complete the project under budget. It decides the starting price for auctions and how to negotiate with multiple contractors.
+  - CompanyAgent(A-F): Represents specialized contractors. Their primary goal is to win contracts for reputation, and their secondary goal is to maximize profit. They decide if and when to bid, and how to respond to negotiation offers.
