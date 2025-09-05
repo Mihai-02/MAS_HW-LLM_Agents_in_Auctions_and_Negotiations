@@ -1,4 +1,4 @@
-# MAS_HW-LLM_Agents_in_Auctions_and_Negotiations
+# MAS HW - LLM Agents in Auctions and Negotiations
 
 A multi-agent simulation where a company uses AI-powered contractors to complete construction projects through a combination of reverse auctions and automated negotiations. The reasoning for each agent is powered by an LLM (GPT-4o-mini, using the OpenAI API).
 
